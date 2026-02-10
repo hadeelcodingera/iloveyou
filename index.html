@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Batman Question 🦇</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0f0f1a, #1b1b2f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Arial', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 45px 35px;
+      border-radius: 22px;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 14px 26px;
+      margin: 10px;
+      border-radius: 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      background: #ff4d6d;
+      color: white;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 20px rgba(255, 77, 109, 0.4);
+    }
+
+    .result {
+      display: none;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .heart {
+      font-size: 70px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      opacity: 0.85;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div id="question">
+      <h1>Do you wanna be my Batman? 🦇</h1>
+      <button onclick="showLove()">Yes</button>
+      <button onclick="showLove()">Absolutely</button>
+    </div>
+
+    <div id="result" class="result">
+      <div class="heart">🖤</div>
+      <h2>Batman & Catwoman</h2>
+      <p>“No masks. No capes. Just us.”</p>
+    </div>
+
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("question").style.display = "none";
+      document.getElementById("result").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
